@@ -1,9 +1,9 @@
 {
   "pluginId": "neodex.traversee",
   "repo": "NDesumeur/neodex-plugin-traversee",
-  "version": "1.3.0",
-  "sha256": "945d74a4f1c6f6925a1fa609c968dcecda74714d5a8f9d8ee377118bdfa9b5c5",
-  "approvedAt": "2026-11-25T17:16:46.587Z",
+  "version": "1.3.1",
+  "sha256": "39dad9cbb5590a1067714f6e5a8f792ebb756722d23f6c9772f33cb51d494198",
+  "approvedAt": "2026-12-03T13:21:55.918Z",
   "neobase": ">=4.0.0",
-  "signature": "9+RZuqDHG57ZW5Bg+v4ZQR9jQkOw3t+XhZuOUOmcoX+h2tb7dX31cjIynz9VoilVxObq8JOQtTfDKmjAzOsKAw=="
+  "signature": "kmudOFQvsJkFut6RrWGKu+I8/0gteH1GiPgRygz4s94U+MgnETGZc+NDf8fHDFYMhPJOj4ykwVWQOqoY4MTRCQ=="
 }
